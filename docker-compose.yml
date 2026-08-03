@@ -1,0 +1,15 @@
+services:
+  odl:
+    build: .
+    container_name: odl
+    hostname: odl
+    ports:
+      - "8181:8181"   # RESTCONF northbound (HTTP)
+      - "6653:6653"   # OpenFlow southbound (Mininet/OVS)
+      - "8101:8101"   # Karaf SSH console
+    volumes:
+      - odl-data:/opt/odl/data
+    restart: unless-stopped
+
+volumes:
+  odl-data:

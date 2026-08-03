@@ -1,0 +1,7 @@
+# Exclude from Docker build context
+.git
+.gitignore
+data/
+.vscode/
+.idea/
+*.md
