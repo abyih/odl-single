@@ -16,7 +16,7 @@ RUN curl -fsSL "${ODL_URL}" -o odl.tar.gz \
 ENV ODL_HOME=/opt/odl
 ENV PATH="${ODL_HOME}/bin:${PATH}"
 
-RUN sed -i '/^featuresBoot\s*=/ s/$/,odl-restconf-nb,odl-openflowplugin-flow-services-ui,odl-mdsal-distributed-datastore,odl-jolokia/' \
+RUN sed -i '/^featuresBoot\s*=/ s/$/,odl-restconf-nb,odl-openflowplugin-flow-services-rest,odl-mdsal-distributed-datastore,odl-jolokia/' \
     ${ODL_HOME}/etc/org.apache.karaf.features.cfg
 
 

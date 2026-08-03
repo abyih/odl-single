@@ -11,7 +11,7 @@ Built for INSA Software-Defined Networking (SDN) Internship.
 - **Single ODL instance** running in Docker
 - **RESTCONF API** on port `8181` (HTTP) for northbound SDN management
 - **OpenFlow 1.3** on port `6653` (TCP) for southbound switch connections
-- **Auto-installed features**: `odl-restconf-nb`, `odl-openflowplugin-flow-services-ui`, `odl-mdsal-distributed-datastore`, `odl-jolokia`
+- **Auto-installed features**: `odl-restconf-nb`, `odl-openflowplugin-flow-services-rest`, `odl-mdsal-distributed-datastore`, `odl-jolokia`
 - **Persistent data** via Docker volumes
 - **Health checks** built into the Docker image
 
@@ -21,8 +21,8 @@ Built for INSA Software-Defined Networking (SDN) Internship.
 
 ### 1. Clone and Navigate
 ```bash
-git clone <repository-url> odl-gravity
-cd odl-gravity/odl-single
+git clone <repository-url> odl-single
+cd odl-single
 ```
 
 ### 2. Build and Start
